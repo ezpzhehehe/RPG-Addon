@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Addon RPG RP",
+    "description": "Texturas do Addon RPG",
+    "uuid": "bac3ed1e-4e6f-4887-bf13-b7fd31f5aa89",
+    "version": [
+      6,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d369c158-72f9-44a2-a968-c03bf92af01f",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    }
+  ]
+}

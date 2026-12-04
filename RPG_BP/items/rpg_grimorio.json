@@ -1,0 +1,14 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rpg:grimorio",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "rpg_grimorio" } },
+      "minecraft:display_name": { "value": "Grimório de Evolução" },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

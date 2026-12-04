@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Addon RPG BP",
+    "description": "Sistema de RPG - menu de evolu\u00e7\u00e3o",
+    "uuid": "05f60c4b-aeff-433e-a23b-37dd185b1427",
+    "version": [
+      6,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a13d5817-e14e-4787-905a-efe77cbe0c13",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "1ceeab6c-eb45-465e-a60a-e89a6ac757f4",
+      "version": [
+        6,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bac3ed1e-4e6f-4887-bf13-b7fd31f5aa89",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    }
+  ]
+}
